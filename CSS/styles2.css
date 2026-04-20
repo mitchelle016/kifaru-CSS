@@ -1,0 +1,39 @@
+body{
+    background-image: url("../images/background.webp");
+}
+#para1{
+    background-color: aqua;
+    height: 100px;
+    color: blue;
+}
+
+#para2{
+    background-color: aqua;
+    height: 100px;
+    color: red;
+}
+
+#para3{
+    background-color: aqua;
+    height: 100px;
+    color: yellow;
+}
+
+.para4{
+    color: white;
+    background-color: darkorchid;
+    height: 100px;
+}
+
+#d1{
+
+    color: blue;
+    background-color: darkorchid;
+    height: 100px;
+}
+
+#d2{
+    color: green;
+    background-color: brown;
+    height: 100px;
+}
